@@ -1,0 +1,30 @@
+###
+POST http://localhost:8080/orders/direct
+Content-Type: application/json
+
+{
+    "customer_id":"customer-1",
+    "product":"Wireless Trackpad",
+    "quantity":2
+}
+
+
+###
+POST http://localhost:8080/orders/direct?simulate_failure=true
+Content-Type: application/json
+
+{
+    "customer_id":"customer-460",
+    "product":"Wireless Trackpad 2",
+    "quantity":2
+}
+
+###
+POST http://localhost:8080/orders
+Content-Type: application/json
+
+{
+    "customer_id":"customer-5",
+    "product":"Wireless Mouse",
+    "quantity":3
+}
